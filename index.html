@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuestra Historia de Amor</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="welcome-screen" class="welcome-screen active">
+      <div class="welcome-content">
+        <h1>Para mi amor</h1>
+        <p id="dedication-name">Sandra</p>
+        <img id="couple-photo" src="img/inicio.jpeg" alt="Nosotros" />
+        <p class="welcome-text">Esta es nuestra historia... 💕</p>
+        <button id="start-btn">Comenzar ❤️</button>
+      </div>
+    </div>
+    <!-- Música de fondo -->
+    <audio id="bg-music" loop>
+      <source src="music/romantic-piano.mp3" type="audio/mpeg" />
+      Tu navegador no soporta audio.
+    </audio>
+
+    <!-- Botón de control de música (corazón que se activa) -->
+    <button
+      id="music-toggle"
+      class="music-btn"
+      title="Activar/Desactivar música"
+    >
+      🔇
+    </button>
+
+    <!-- Contador (lo agregamos en la vista general) -->
+    <div id="days-counter" class="days-counter"></div>
+
+    <div class="background-particles"></div>
+
+    <div id="general-view" class="view active">
+      <h1 class="title">Nuestra Historia</h1>
+      <button id="fullscreen-btn" class="fullscreen-btn">
+        Ver como presentación ▶️
+      </button>
+      <p class="subtitle">Tú y yo, desde el primer latido</p>
+      <div class="timeline">
+        <!-- Los puntos se generan con JS -->
+      </div>
+      <div id="anniversary-counter" class="days-counter"></div>
+    </div>
+
+    <div id="detail-view" class="view">
+      <button id="back-btn">← Volver</button>
+      <h2 id="detail-title"></h2>
+      <div class="carousel">
+        <button class="prev">←</button>
+        <div class="carousel-inner">
+          <!-- Fotos y textos se generan con JS -->
+        </div>
+        <button class="next">→</button>
+      </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  </body>
+</html>
